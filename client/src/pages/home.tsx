@@ -4,9 +4,13 @@ import SEO from "@/components/seo";
 import { ArrowRight, Check, Star } from "lucide-react";
 import marbleTexture from "@assets/generated_images/white_and_gold_marble_texture_background.png";
 import deskImage from "@assets/generated_images/modern_minimalist_office_desk_web_design.png";
+import pricingImage from "@assets/generated_images/affordable_luxury_pricing_display.png";
+import structureImage from "@assets/generated_images/website_structure_layouts_visualization.png";
+import mistakesImage from "@assets/generated_images/common_web_design_mistakes_illustration.png";
 
 export default function Home() {
   const featuredPosts = PILLARS.flatMap(p => p.posts.map(post => ({...post, pillarSlug: p.slug}))).slice(0, 3);
+  const postImages = [pricingImage, structureImage, mistakesImage];
 
   const schema = {
     "@context": "https://schema.org",
@@ -175,16 +179,18 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {featuredPosts.map((post) => (
+            {featuredPosts.map((post, idx) => (
               <article key={post.slug} className="group cursor-pointer">
                 <Link href={`/blog/${post.slug}`}>
                   <a className="block">
-                    <div className="aspect-[4/3] bg-secondary mb-6 relative overflow-hidden">
-                      <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300" />
-                      {/* Placeholder for post image */}
-                      <div className="w-full h-full flex items-center justify-center text-muted-foreground/20 font-serif text-4xl">
-                        Web 247
-                      </div>
+                    <div className="aspect-[4/3] bg-secondary mb-6 relative overflow-hidden shadow-lg">
+                      <img 
+                        src={postImages[idx]} 
+                        alt={post.title}
+                        loading="lazy"
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      />
+                      <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
                     </div>
                     <div className="flex items-center space-x-2 text-xs text-primary font-bold uppercase tracking-widest mb-3">
                       <span>Blog</span>
