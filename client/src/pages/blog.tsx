@@ -71,23 +71,6 @@ export default function BlogPost() {
         {/* Content Body */}
         <div className="container mx-auto px-6 max-w-3xl">
           <div className="prose prose-xl prose-neutral font-light leading-loose text-foreground/80 drop-cap" dangerouslySetInnerHTML={{ __html: post.content }} />
-          
-          {/* Added Content for length/demo purposes */}
-          <div className="prose prose-lg prose-neutral mt-8 text-muted-foreground">
-            <p>
-              When running a local business in Halifax, your digital presence is your storefront. 
-              Just as you wouldn't leave your physical store cluttered and unlit, your website needs to be clean, welcoming, and easy to navigate.
-            </p>
-            <h3>Key Takeaways for Business Owners</h3>
-            <ul>
-              <li>Focus on clarity over cleverness.</li>
-              <li>Ensure your contact information is visible on every page.</li>
-              <li>Use local imagery to build trust with the Halifax community.</li>
-            </ul>
-            <p>
-              At Web 247, we specialize in solving these exact problems. We don't just build websites; we build digital assets that work for you 24/7.
-            </p>
-          </div>
 
           {/* CTA Box */}
           <div className="mt-16 p-8 md:p-12 bg-black text-white text-center relative overflow-hidden">
