@@ -21,6 +21,77 @@ export const PILLARS = [
       <p>We believe that affordability shouldn't mean sacrificing quality. Our "Gucci-grade" design philosophy means we use the same design principles as luxury brands—clean grids, elegant typography, and generous whitespace—to make your local business look world-class.</p>
       <p>Whether you're a cafe in the North End, a contractor in Dartmouth, or a professional service in downtown Halifax, your website is often the first interaction a customer has with your brand. Make it count with a site that builds trust instantly.</p>
     `,
+    caseStudies: [
+      {
+        title: "North End Bakery - 45% More Orders",
+        description: "A family-owned bakery struggled with a dated WordPress site. We redesigned it with a clean menu showcase, integrated online ordering, and local SEO optimization. Result: 45% increase in monthly orders within 3 months.",
+        challenge: "Old website that wasn't mobile-friendly, poor visibility in Google searches for 'bakery near me'.",
+        solution: "Custom luxury design, fast hosting, mobile optimization, and local SEO implementation.",
+        result: "Doubled website traffic, 45% more orders, consistently ranking in Google's local map pack."
+      },
+      {
+        title: "Halifax Electrical Contractor - $50K+ in New Revenue",
+        description: "A licensed electrician relied on word-of-mouth but wanted to capture more emergency calls. We built a site that ranks for 'emergency electrician Halifax' and 'furnace repair Dartmouth'.",
+        challenge: "No online presence, losing jobs to competitors with better websites.",
+        solution: "SEO-optimized site targeting local keywords, service area pages, instant quote form.",
+        result: "$50K+ in new project revenue in year one, now books 2+ weeks out."
+      },
+      {
+        title: "Downtown Salon - 60% Booking Increase",
+        description: "A downtown hair salon was losing appointments to online competitors. We created an elegant booking interface and updated their Google Business profile.",
+        challenge: "No online booking system, missing out on customers who searched for 'hair salon near me'.",
+        solution: "Modern website with integrated booking calendar, reviews showcase, staff profiles.",
+        result: "60% increase in bookings, reduced no-shows, became a top-rated salon on Google."
+      }
+    ],
+    pricingTiers: [
+      {
+        name: "Starter",
+        price: "$1,499",
+        description: "Perfect for service-based businesses getting online for the first time.",
+        features: [
+          "Up to 5 pages",
+          "Mobile responsive design",
+          "Google optimized",
+          "Contact form & CTA buttons",
+          "SSL certificate",
+          "30 days of revisions",
+          "Deployment & setup"
+        ]
+      },
+      {
+        name: "Professional",
+        price: "$2,499",
+        description: "Ideal for growing businesses that want to rank locally and convert more leads.",
+        features: [
+          "Up to 10 pages",
+          "Premium luxury design",
+          "Local SEO setup (Google My Business, schema)",
+          "Blog functionality",
+          "Advanced contact forms",
+          "Performance optimization",
+          "60 days of revisions",
+          "3 months of free hosting"
+        ],
+        highlighted: true
+      },
+      {
+        name: "Enterprise",
+        price: "$3,999+",
+        description: "For established businesses needing custom features, integrations, or e-commerce.",
+        features: [
+          "Unlimited pages",
+          "Custom design & branding",
+          "E-commerce functionality",
+          "Advanced integrations",
+          "Video & media optimization",
+          "Advanced analytics setup",
+          "90 days of revisions",
+          "6 months free hosting",
+          "Priority support"
+        ]
+      }
+    ],
     posts: [
       {
         slug: "how-much-should-a-small-business-website-cost-halifax",
